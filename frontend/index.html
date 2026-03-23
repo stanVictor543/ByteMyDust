@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Byte My Dust</title>
+    <style>
+                /* --- NIEUW: Startscherm Layout --- */
+
+        /* Zolang het startscherm actief is, centreer alles in het midden */
+        body.start-screen {
+            justify-content: center;
+        }
+
+        /* Verberg de chat-container volledig op het startscherm */
+        body.start-screen .chat-container {
+            display: none;
+        }
+
+        /* Styling voor de grote welkomsttekst en het logo */
+        .welcome-container {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* --- NIEUW: Styling voor het logo --- */
+        .welcome-logo {
+            display: block;          /* Zorgt ervoor dat margin: auto werkt */
+            margin: 0 auto 20px auto; /* Centreert het logo en geeft 20px ruimte aan de onderkant */
+            max-width: 500px;       /* Beperkt de breedte van het logo */
+            height: auto;           /* Behoudt de verhoudingen van het logo */
+        }
+        /* ------------------------------------- */
+
+        .welcome-container h1 {
+            font-size: 2.5rem;
+            font-weight: 500;
+            margin: 0;
+        }
+
+        /* Verberg de welkomsttekst en het logo zodra de chat is gestart */
+        body:not(.start-screen) .welcome-container {
+            display: none;
+        }
+
+        body.start-screen {
+            justify-content: center;
+        }
+
+        
+
+
+        body { 
+            background-color: #000000; /* Standaardkleur */
+            display: flex; flex-direction: column; align-items: center; 
+            height: 100vh; margin: 0; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
+            color: #e3e3e3; 
+            transition: background-color 0.3s; /* Zorgt voor een vloeiende kleurovergang */
+        }
+        
+        /* --- NIEUW: Menu en Dropdown Styling --- */
+        .top-bar {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            z-index: 100;
+        }
+
+        .menu-button {
+            background: transparent;
+            border: none;
+            color: #e3e3e3;
+            cursor: pointer;
+            padding: 8px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.2s;
+        }
+
+        .menu-button:hover { background-color: rgba(255, 255, 255, 0.1); }
+        .menu-icon { width: 24px; height: 24px; fill: currentColor; }
+
+        .dropdown {
+            position: absolute;
+            top: 50px;
+            left: 0;
+            background-color: #1e1f20;
+            border-radius: 12px;
+            padding: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+            min-width: 200px;
+            display: none; /* Standaard verborgen */
+            flex-direction: column;
+            gap: 10px;
+            border: 1px solid #333;
+        }
+
+        .dropdown.show { display: flex; } /* Wordt toegevoegd via JS */
+
+        .dropdown-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 14px;
+        }
+
+        input[type="color"] {
+            border: none;
+            border-radius: 4px;
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+            background: transparent;
+            padding: 0;
+        }
+
+        .textarea:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+        }
+
+        .send-button:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+        }
+        /* --- EINDE NIEUW --- */
+
+        .chat-container { width: 100%; max-width: 750px; flex-grow: 1; overflow-y: auto; padding: 60px 20px 20px 20px; display: flex; flex-direction: column; gap: 20px; box-sizing: border-box; }
+        .message { display: flex; line-height: 1.5; }
+        .message.user { justify-content: flex-end; }
+        .message-content { padding: 12px 16px; border-radius: 18px; max-width: 80%; word-wrap: break-word; }
+        .user .message-content { background-color: #1e1f20; }
+        .bot .message-content { background-color: transparent; }
+        
+        .input-container { width: 100%; max-width: 750px; padding: 20px; box-sizing: border-box; background-color: transparent; }
+        .input-box { background-color: #1e1f20; border-radius: 30px; padding: 12px 16px; display: flex; align-items: center; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); }
+        .textarea { flex-grow: 1; background: transparent; border: none; color: #e3e3e3; font-size: 16px; padding: 4px 10px; resize: none; outline: none; min-height: 24px; max-height: 200px; line-height: 1.5; overflow-y: auto; }
+        .textarea::placeholder { color: #a0a0a0; }
+        .send-button { background-color: transparent; border: none; color: #e3e3e3; cursor: pointer; padding: 8px; border-radius: 50%; display: flex; justify-content: center; align-items: center; transition: background-color 0.2s; margin-left: 8px; }
+        .send-button:hover { background-color: #333639; }
+        .send-icon { width: 24px; height: 24px; fill: currentColor; }
+    </style>
+</head>
+<body class="start-screen">
+
+    <div class="top-bar">
+        <button class="menu-button" id="menu-toggle" title="Menu">
+            <svg class="menu-icon" viewBox="0 0 24 24">
+                <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"></path>
+            </svg>
+        </button>
+        
+        <div class="dropdown" id="settings-dropdown">
+            <div class="dropdown-item">
+                <label for="bg-color-picker">Appearance:</label>
+                <input type="color" id="bg-color-picker" value="#000000" title="Choose background color">
+            </div>
+        </div>
+    </div>
+
+    <div class="welcome-container">
+        <img src="byte_my_dust_nob.png" alt="Byte My Dust Logo" class="welcome-logo">
+        <h1>Hello! How can I help you today?</h1>
+    </div>
+
+    <div class="chat-container" id="chat-container">
+    </div>
+
+    <div class="input-container">
+        <form class="input-box" id="chat-form">
+            <textarea 
+                id="user-input"
+                class="textarea" 
+                name="question" 
+                placeholder="Ask a question..." 
+                rows="1"
+                oninput="this.style.height = 'auto'; this.style.height = (this.scrollHeight) + 'px';"></textarea>
+            
+            <button class="send-button" type="submit" title="Send">
+                <svg class="send-icon" viewBox="0 0 24 24">
+                    <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+                </svg>
+            </button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
