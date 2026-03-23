@@ -1,1 +1,1 @@
-Beginning of a project
+Beginning of a project.
