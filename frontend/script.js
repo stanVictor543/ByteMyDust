@@ -96,7 +96,14 @@ function appendMessage(text, sender) {
     messageDiv.classList.add('message', sender);
     const contentDiv = document.createElement('div');
     contentDiv.classList.add('message-content');
-    contentDiv.textContent = text;
+    // Als de bot praat, zet de Markdown om naar mooie HTML.
+    // Voor de gebruiker houden we het gewone tekst (dat is veiliger).
+    if (sender === 'bot') {
+        contentDiv.innerHTML = marked.parse(text);
+    } else {
+        contentDiv.textContent = text;
+    }
+    
     messageDiv.appendChild(contentDiv);
     chatContainer.appendChild(messageDiv);
     chatContainer.scrollTop = chatContainer.scrollHeight;

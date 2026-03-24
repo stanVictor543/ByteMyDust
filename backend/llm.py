@@ -37,7 +37,7 @@ async def generate_answer(question: str, context_chunks: list[str]) -> str:
     # 3. Roep de lokale Ollama API aan
     url = "http://localhost:11434/api/generate"
     payload = {
-        "model": "llama3.2:1b",
+        "model": "llama3.1:8b",
         "prompt": prompt,
         "stream": False
     }
@@ -60,14 +60,14 @@ async def generate_answer(question: str, context_chunks: list[str]) -> str:
 
 
 def build_prompt(question: str, context: str) -> str:
-    """
-    Assemble the RAG prompt sent to the LLM.
-    Centralised here so all teammates can tweak it in one place.
-    """
     return (
-        "You are a helpful assistant. Answer the question below using ONLY "
-        "the provided context. If the context does not contain enough "
-        "information, say so clearly.\n\n"
+        "You are a helpful, professional, and direct assistant for our company. "
+        "Answer the user's question based ONLY on the provided context.\n\n"
+        "Follow these strict rules:\n"
+        "1. Start immediately by answering the user's specific question in the very first sentence. Do NOT start with general background information. Get straight to the point.\n"
+        "2. Use bullet points and **bold text** to make the answer highly readable and scannable.\n"
+        "3. DO NOT use filler phrases like 'Based on the provided context' or 'The text mentions'. Just state the facts.\n"
+        "4. If the context does not contain the answer, simply say: 'I cannot find the answer to this in the company documents.'\n\n"
         f"Context:\n{context}\n\n"
         f"Question: {question}\n\n"
         "Answer:"
