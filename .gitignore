@@ -1,7 +1,0 @@
-# Ignore the SQLite database file
-*.sqlite3
-
-# Ignore SQLite journal and temporary files
-*.sqlite3-journal
-*.sqlite3-shm
-*.sqlite3-wal
