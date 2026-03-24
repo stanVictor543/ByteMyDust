@@ -1,0 +1,162 @@
+Corruption prevention
+Scope: DEW21, DONETZ
+Content responsibility: RG
+Document status: Approved
+Approval date: GF TT.MM.YYYY
+Classification: Internal
+Review interval: Annually
+Content:
+This policy is designed to prevent corruption. It regulates the handling of various forms of accepting and granting benefits (such as gifts or invitations).
+Appendices
+- Appendix 1: Examples of the application of the two-stage testing process
+- Appendix 2: Special instructions for the allocation of grants (tickets)
+- Appendix 3: Form for documenting the use of tickets
+Additional internal regulations:
+- Code of Conduct DEW21
+- Guidelines on Donations and Sponsorship (VR 324-14)
+Other relevant external regulations:
+- current legislation (in particular, criminal law, labor law, and civil law)
+Contents
+1 Combating corruption at DEW21/DONETZ .............................................................................................................. 2
+2 General principles regarding the acceptance of donations ......................................................................................... 2
+3 Review process for the acceptance of donations ...................................................................................................... 3
+3.1 3.1.1 3.1.2 3.2 3.3 Review step 1 – Risk indicators ....................................................................................................................... 3
+Risk indicators with critical review results ..................................................................................................... 3
+Risk indicators with non-critical review results ................................................................................................. 4
+Review step 2 – Value limits ............................................................................................................................... 4
+Approval of a critical donation via workflow ................................................................................................. 5
+3.4 Special regulations ............................................................................................................................................... 5
+4 Allocation of donations ............................................................................................................................................ 5
+5 Special considerations for public officials ................................................................................................................. 6
+6 Consequences of non-compliance .......................................................................................................................... 6
+1 Combating corruption at DEW21/DONETZ.
+This procedural guideline summarizes the key regulations for corruption prevention.
+It contributes to reducing corruption risks and is intended to protect employees and the company from violations of regulations and the resulting damage.
+Corruption is understood as the preferential treatment of business partners based on the granting of unfair advantages (e.g., bribes). A distinction is made between active corruption (bribery) and passive corruption (susceptibility to bribery). The issue of corruption is particularly evident in payments such as invitations and gifts, which are considered particularly prone to corruption.
+2. Basic principles regarding the acceptance of grants.
+In many areas of business, it is considered good practice to occasionally offer benefits, such as invitations to company events or a shared lunch. This is not fundamentally prohibited. However, it becomes problematic when, over time or due to the high value of a benefit, social obligations are created that hinder fair competition and lead to preferential treatment that is not objectively or professionally justified. To mitigate corruption risks, the following principles for accepting benefits are established, which must be observed whenever accepting a benefit.
+Principles
+a) Accepting donations for oneself / designated individuals / family members / third parties in exchange for preferential treatment is prohibited.
+b) It is forbidden to request or demand donations from business partners.
+c) Accepting cash or individual cash-equivalent donations (such as vouchers / credits / discounts / loans / securities / lottery tickets) is prohibited.
+d) Bringing family members or other private individuals (e.g., ex-partners) to events is only permitted in exceptional cases if such inclusion is typical for the event (e.g., at balls or receptions).
+e) The principle of individual case assessment applies. Employees are encouraged to consult with their supervisor in cases of doubt. In the event of conflicting views (e.g., between employees and supervisors), the final decision rests with the CCO.
+3. Review process for accepting grants.
+In principle, before accepting a grant, it must be clarified whether the grant is inadmissible or potentially problematic.
+
+When reviewing the acceptance of a grant, two review steps must be taken into account:
+
+- Review step 1: First, risk indicators (i.e., the circumstances surrounding the grant) must be examined to determine whether they could lead to the grant being considered problematic.
+- Review step 2: Following the risk indicator review, the appropriateness of the grant must be questioned based on value limits.
+3.1 Test Step 1 – Risk Indicators
+In Step 1 – the review of risk indicators by the recipient of a grant – the fundamental principle is that grants, regardless of their value, could be considered potentially behavior-influencing under certain circumstances, and are therefore critical. Examples of risk indicators to be reviewed include:
+
+Risk Indicators
+a) Purpose of the grant
+b) Timing of the grant
+c) Frequency of the grant
+d) Subject-matter relevance of the grant
+e) Transparency of the grant
+f) Other circumstances of the grant
+
+The circumstances surrounding the acceptance of grants must always be considered as a whole. The following tables present examples of the results of a risk indicator review.
+3.2 Test Step 2 – Limit Values
+In a second step, before granting a subsidy, the appropriateness of the subsidy must be assessed using value thresholds. The appropriateness of a subsidy depends on the personal circumstances of the person receiving the subsidy. Accordingly, various value thresholds will be defined below depending on the group of recipients. In the case of value thresholds, the locally customary (gross) equivalent will be used as an indicator of appropriateness.
+3.3 Approval of a critical payment via workflow.
+If test step 1 and/or test step 2 yield a critical test result, the funding must either be rejected or an approval request must be submitted by the person or group of people who will receive the funding. The approval request must be submitted digitally via SAP Fiori under the “My Funding” tile.
+3.4 Special Regulations
+In situations where prior approval cannot be obtained in exceptional cases, such as when spontaneously invited to a business lunch, consultation with the manager at the relevant hierarchical level may be necessary afterward. Approval can then be granted retroactively.
+
+If, for reasons of politeness, it is not possible to decline a contribution that is not eligible for approval in individual cases, the contribution should be transferred to the compliance organization, which can, for example, donate it to charitable organizations.
+4 Allocation of grants
+The invitation of business partners and the distribution of gifts are also considered part of normal business dealings and relationship management. However, when distributing gifts, it is essential to ensure that there is absolutely no appearance of improper or unfair influence.
+Gifts should always be clearly identified as such, for example, through appropriate documentation such as a cover letter accompanying the invitation or a logo on the gift.
+A separate approval process for the distribution of gifts is generally not required by the compliance management department. This is because the extent to which the acceptance of a gift by an external party is legitimate depends individually on the compliance regulations that apply to them.
+However, the compliance management department strongly advises that the above-mentioned principles for accepting gifts, the example risk indicators, and the principle of appropriateness be included in the decision-making process when distributing gifts.
+In order to protect the company, it is recommended that, in cases of doubt, the following notice be given in writing to the recipient of a gift:
+"Please check whether the acceptance of the gift is compatible with the compliance regulations of your organization."
+In the case of public officials (see details under point 5), the following sentence may be added:
+"If you are a public official, we assume that you have obtained the approval of your employer to accept the gift."
+Special case: Distribution of tickets
+When distributing tickets as part of business activities, the supplementary information in Annex 2 should be taken into account. The distribution of tickets must be documented. The form in Annex 3 should be used for documentation.
+
+5 Special Considerations for Public Officials
+Whenever individuals holding public office are among the invitees, special caution is required, as particularly strict rules apply to them.
+
+Individuals holding public office are those who are in a public-law employment relationship or perform tasks on behalf of the public administration. They serve as the "extended arm of the state" and perform administrative tasks (e.g., civil servants, judicial officers, experts, mayors, police officers, and other employees of the public service).
+
+Whether individuals should be considered the "extended arm of the state" requires individual assessment in many cases. Employees of DEW21 and DONETZ are not considered individuals holding public office, due to corresponding regulations in the articles of association.
+
+Contributions to individuals holding public office should be avoided as much as possible. A contribution to an individual holding public office is generally only possible if the contribution remains within a very limited scope and, if necessary, is approved by the individual's supervisor.
+
+Exceptions are only possible in very rare cases (e.g., in the case of an individual holding public office representing the organization) and should only be made after consultation with the CCO.
+6 consequences in case of non-compliance.
+In the event of violations, labor law, criminal law, and civil law sanctions may be imposed.
+Appendix 2: Special instructions for the allocation of grants.
+Contents
+1. Introduction .......................................................................................................................................................... 1
+2. General Information ............................................................................................................................................... 1
+3. Types of Admission Ticket Usage ........................................................................................................................... 2
+3.1 – Usage of Tickets for DEW21/DONETZ Employees ......................................................................................... 2
+3.1.1 – Representation ...................................................................................................................................................... 2
+3.1.2 – Bonus .................................................................................................................................................................... 2
+3.1.3 – Use for Internal Activities .................................................................................................................................... 2
+3.2 – Use of Tickets by External Parties ........................................................................................................................ 3
+3.2.1 – Maintaining Contact with External Parties .......................................................................................................... 3
+3.2.2 – Use for External Activities .................................................................................................................................. 4
+3.3 – Use of Tickets for DEW21/DONETZ Employees and External Parties ................................................................... 5
+4. Other ....................................................................................................................................................................... 5
+1. Introductory remarks
+Due to several legislative changes, the issue of corruption has increasingly come into focus for law enforcement agencies in recent years. Furthermore, the legal regulations have become stricter. The practice of companies inviting people to events, as a special form of hospitality, has been repeatedly discussed. There is a risk that the distribution and use of event tickets could be interpreted as an exchange of an improper benefit.
+As part of its business activities, DEW21/DONETZ has event tickets available for various events. Therefore, the following section will specifically regulate the handling of these tickets, in addition to the general guidelines in the procedural policy.
+The aim is to ensure that social interaction with customers and business partners remains possible. The key is to create transparency and avoid conflicts of interest, in addition to preventing legal prosecution.
+2 General Information
+The following steps must be observed when accepting or issuing tickets.
+- In the first step, risk indicators should be taken into account (see Section 3.1 of the procedural guidelines).
+- In the second step, whether the issuance of tickets is legitimate in view of the value of the tickets also depends on the value of the tickets, as well as the personal circumstances and the position of the recipient -> value limits (see Section 3.2 of the procedural guidelines).
+The principle of individual case assessment applies. If there are any questions regarding understanding, suspicion, or doubt, the responsible manager and/or a compliance contact person should be contacted.
+According to § 37 b paragraph 3 sentence 3 of the German Income Tax Act (EStG), all invited guests must be informed about the taxation of the tickets. This can be done, for example, via the invitation letter or appropriate stickers on the tickets.
+3.3 Types of ticket usage
+The following types of ticket usage are distinguished below:
+
+- 3.1 - Ticket usage for DEW21/DONETZ employees
+- 3.2 - Ticket usage for external parties
+- 3.3 - Ticket usage for DEW21/DONETZ employees and external parties
+4.3.1 – Use of the cards by DEW21/DONETZ employees.
+When using the cards for DEW21/DONETZ employees, three types of usage are possible:
+- 3.1.1 - Representation,
+- 3.1.2 - Bonus,
+- 3.1.3 - Use for internal campaigns.
+5 3.1.1. - Representation
+In the case of representation, the tickets are used to enable DEW21/DONETZ employees to represent the company externally at events.
+Example: The sales manager receives tickets for the opening of a trade fair that DEW21/DONETZ supports, in the company's interest.
+6 3.1.2 - Bonus
+In the event of a bonus, the tickets will be awarded to employees in recognition of outstanding performance.
+The approval of tickets as a bonus is done by the responsible manager.
+Example: An employee receives 2 tickets for a Borussia Dortmund home game outside of the standard performance review process.
+7 3.1.3 – Use for internal activities
+During an event organized for internal purposes, tickets are distributed among the employees.
+
+Example: A cultural event is sponsored by DEW21/DONETZ. As a result, the companies receive free tickets for the event. These tickets are raffled off at a company employee event.
+8 3.2 – Use of the cards by external parties.
+When external parties use the cards, a distinction is made between two types of use:
+
+- 3.2.1 – Distribution for maintaining contacts,
+- 3.2.2 – Use for external events.
+9 3.2.1 - Maintaining contact with external partners.
+When maintaining contact with external parties, specific business partners of all kinds are invited to events. From a compliance perspective, this type of use must be strictly regulated, as it could create the appearance of undue influence.
+In particular, the distribution of tickets to public officials can only be done under strict conditions (see Chapter 5 of the procedural guidelines).
+In order to prevent even the so-called "appearance of impropriety," various examples of what to do and what not to do when using the tickets for external parties are explained here. The circumstances surrounding the allocation of tickets must be assessed in their entirety on a case-by-case basis.
+10 3.2.2 – Use for external activities.
+During an event for an external promotion, tickets are distributed for advertising purposes without being specifically targeted at a particular business partner. The tickets were either purchased specifically for this purpose or come from a sponsorship allocation.
+
+Example: Tickets are raffled off on the radio to strengthen customer loyalty.
+11 3.3 – Use of the cards for DEW21/DONETZ employees and external parties.
+Depending on the event, the available tickets can also be used simultaneously for DEW21/DONETZ employees and for specifically targeted external participants.
+Example: For the Dortmund Museum Night, 50 free tickets are available. The corporate communications department distributes 25 tickets to selected customers, and 25 tickets are distributed to employees.
+12. 4. Other
+In the event of a short-notice cancellation by an external ticket holder, it is possible to transfer the admission ticket to:
+
+- an internal DEW21/DONETZ employee, or
+- an external party who, from a compliance perspective, is undoubtedly not a risk.
+The documentation needs to be updated accordingly.

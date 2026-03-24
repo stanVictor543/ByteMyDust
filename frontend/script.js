@@ -34,7 +34,7 @@ document.addEventListener('click', function (e) {
 
 // Point this at your FastAPI server.
 // During local dev the backend runs on port 8000, frontend on its own server.
-const API_URL = 'http://localhost:8000/api/chat';
+const API_URL = 'http://localhost:8050/api/chat';
 
 userInput.addEventListener('keydown', function (e) {
     if (e.key === 'Enter' && !e.shiftKey) {

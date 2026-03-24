@@ -1,17 +1,17 @@
 """
-llm.py – LLM integration stub
-==============================
-Your friend fills in the real model call here (OpenAI, Ollama, HuggingFace, etc.).
+llm.py – LLM integration met Ollama (llama3.2:1b)
+=================================================
 """
 
 import logging
+import httpx
 
 logger = logging.getLogger(__name__)
 
 
 async def generate_answer(question: str, context_chunks: list[str]) -> str:
     """
-    Generate an answer given a question and retrieved context chunks.
+    Generate an answer given a question and retrieved context chunks using local Ollama.
 
     Args:
         question:       The user's raw question.
@@ -19,30 +19,8 @@ async def generate_answer(question: str, context_chunks: list[str]) -> str:
 
     Returns:
         A string answer from the LLM.
-
-    TODO (your friend): replace the stub below with a real LLM call, e.g.:
-
-    --- OpenAI example ---
-        import openai
-        context_text = "\\n\\n".join(context_chunks) or "No context available."
-        prompt = build_prompt(question, context_text)
-        response = await openai.ChatCompletion.acreate(
-            model="gpt-4o",
-            messages=[{"role": "user", "content": prompt}],
-        )
-        return response.choices[0].message.content
-
-    --- Ollama (local) example ---
-        import httpx
-        async with httpx.AsyncClient() as client:
-            r = await client.post("http://localhost:11434/api/generate", json={
-                "model": "llama3",
-                "prompt": build_prompt(question, "\\n\\n".join(context_chunks)),
-                "stream": False,
-            })
-        return r.json()["response"]
     """
-    logger.debug(f"generate_answer called (stub) – question: '{question}'")
+    logger.debug(f"generate_answer called – question: '{question}'")
 
     if not context_chunks:
         return (
@@ -50,13 +28,35 @@ async def generate_answer(question: str, context_chunks: list[str]) -> str:
             "Please make sure documents have been loaded into the database."
         )
 
-    # Stub: echo back that context was found but LLM isn't wired yet
-    preview = context_chunks[0][:120] + "..." if len(context_chunks[0]) > 120 else context_chunks[0]
-    return (
-        f"[LLM stub] Found {len(context_chunks)} context chunk(s). "
-        f"First chunk preview: \"{preview}\". "
-        f"Wire up the real model in llm.py to get a proper answer."
-    )
+    # 1. Combineer de context chunks tot één grote string
+    context_text = "\n\n".join(context_chunks)
+    
+    # 2. Bouw de prompt met de context en de vraag
+    prompt = build_prompt(question, context_text)
+
+    # 3. Roep de lokale Ollama API aan
+    url = "http://localhost:11434/api/generate"
+    payload = {
+        "model": "llama3.2:1b",
+        "prompt": prompt,
+        "stream": False
+    }
+
+    try:
+        # We gebruiken een wat hogere timeout (bijv. 60s) omdat lokaal genereren even kan duren
+        async with httpx.AsyncClient(timeout=60.0) as client:
+            response = await client.post(url, json=payload)
+            response.raise_for_status()  # Gooit een error als de HTTP request faalt
+            
+            data = response.json()
+            return data.get("response", "Geen antwoord ontvangen van Ollama.")
+            
+    except httpx.RequestError as e:
+        logger.error(f"Fout bij verbinden met Ollama: {e}")
+        return f"Er is een netwerkfout opgetreden bij het bereiken van Ollama: {e}. Zorg dat Ollama draait."
+    except Exception as e:
+        logger.error(f"Onverwachte fout: {e}")
+        return f"Er is een onverwachte fout opgetreden: {e}"
 
 
 def build_prompt(question: str, context: str) -> str:

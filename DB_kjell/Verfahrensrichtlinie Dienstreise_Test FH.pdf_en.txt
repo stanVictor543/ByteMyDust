@@ -1,0 +1,109 @@
+Business trip
+Content:
+This procedural guideline defines the requirements for handling business trips and the official use of privately owned vehicles.
+
+Scope: DEW21, DONETZ
+Content responsibility: P / PG / FR
+Document status: Consolidated
+Review interval: Annually
+Appendices
+- Appendix 1: Processes
+- Appendix 2: Use of Privately Owned Vehicles
+- Appendix 3: Processing of Expense Reimbursements
+- Appendix 4: Additional Compensation
+- Appendix 5: Recording and Settlement of Business Trips via Fiori
+Further internal regulations:
+
+- Framework agreement on the mobility concept (effective from January 1, 2022)
+- VR 324-19: Decision-making and authorization guidelines
+- VR 324-12: Corruption prevention
+- Code of conduct
+- Letter from the Works Council dated November 19, 2012 (“External speaker engagements”)
+Additional external regulations:
+- State Travel Expenses Act of North Rhine-Westphalia (LRKG NRW)
+- Income Tax Act (EStG)
+- Wage Tax Guidelines (LStR)
+- Value Added Tax Act (UStG)
+- Collective Agreement for Public Utilities (TV-V)
+- Collective Agreement on the Payment of Organizational Unit-Specific Flat Rates
+- Various internal regulations regarding working hours
+For the sake of better readability, we will avoid using a string of gender-specific terms and instead use only one form in each case (e.g., "the employee"). Of course, all provisions of this procedural guideline, including the appendices, apply regardless of gender.
+1) General
+Business trips and travel on company business should primarily be carried out by all parties involved, taking into account principles of cost-effectiveness. Ecological and occupational safety aspects (e.g., stress levels) should also be considered. These aspects should be assessed on a case-by-case basis by the employee together with their supervisor. Deviations from the principles mentioned below in this procedural guideline (VR) are only permitted in justified exceptional cases. If questions or discretionary decisions arise regarding the interpretation of the VR or other regulations, the respective responsible supervisors will decide, possibly after consulting with P and/or FR.
+
+Further details/explanations on the topic of business trips are available on the intranet. The travel expense officers of the individual departments are available to provide advice and support for any questions.
+2) Definitions
+External assignment:
+An employee is temporarily assigned to work outside of their primary workplace, the operational facilities of DEW21 and DONETZ, and their home/home office, due to operational reasons.
+Types of external assignment:
+a) Business trip: External assignment in Dortmund or directly adjacent cities (Hagen, Bochum, Herne) or districts (Unna, Ennepe-Ruhr, Recklinghausen)
+b) Business travel: External assignment outside the business trip area
+Primary workplace:
+The employee's primary workplace is the respective fixed operational facility of DEW21 and DONETZ (Günter-Samtlebe-Platz, Zinkhütte facility, Lindenhorst facility), to which the employee or their organizational unit is permanently assigned.
+Training and further education trip:
+The main characteristic of a training and further education measure lies in the training character of the respective event.
+- Training and further education trip: Seminars, conferences, events for the exchange of experience, workshops with a training character
+- Not a training and further education trip: Activities in working groups, pure trade fair visits, meetings with customers/suppliers. Online seminars also do not fall under the provisions of VR 321-02; online seminars should be registered via the "My Online Seminars" workflow in SAP Fiori.
+3) Processing / Handling / Execution
+During on-call duties or business trips conducted as part of the “start from anywhere” principle (e.g., starting professional activities not at the primary workplace), the priorities outlined in section 3c) do not apply.
+For every assignment outside the regular workplace, the guidelines of the relevant department must be followed regarding the specific details of the process (e.g., verbal coordination with management regarding absence).
+For detailed information on the procedural handling: see Appendix 1.
+For further information on the use of privately owned vehicles: see Appendix 2.
+4) Recording of work assignments and business trips via workflow.
+Depending on the circumstances of the business trip, an entry must be made in the workflows “My Travel Requests” and/or “My Expense Report.”
+- Workflow “My Travel Requests”: Enables the approval of a travel request that requires approval by the responsible manager.
+- Workflow “My Expense Report”: Enables the accounting for or reimbursement of expenses as well as the recording of benefits (e.g. meals).
+When considering costs, the entire business trip must be taken into account. This means that any various cost items incurred must be added together, and approval must be obtained or waived in accordance with the specified value limits.
+5) Billing/Invoice
+For the purpose of expense reporting, the employee first enters all necessary information into the relevant workflows. Documents or receipts in paper form should be forwarded to the department’s travel expense officer. For detailed information, see Appendix 3.
+
+The expense report for the business trip or service visit must be submitted immediately after the return, but no later than 4 weeks after the business trip (the statutory limitation periods remain unchanged).
+6) Other
+Supplementary regulations:
+
+To the extent that this procedural guideline, including its appendices, does not contain specific or separate regulations, the North Rhine-Westphalia State Travel Expenses Act shall apply accordingly.
+Travel expense advances:
+A decision is made by the direct supervisor. An advance of up to 80% of the expected travel expenses is possible.
+Taking external parties on business trips:
+Only permitted in exceptional cases. Approval from at least level B2 and the Chief Compliance Officer is required.
+Combining business and private trips:
+Only permitted in exceptional cases. Approval from at least level B2 and the Chief Compliance Officer is required.
+7) Consequences of non-compliance.
+Violations of the procedural guidelines may result in labor law consequences.
+Appendix 2: Guidelines for the Use of Privately Owned Passenger Cars
+Condition of the car.
+If the employee uses a private car for business purposes, they must ensure that the car is in a roadworthy condition.
+
+Financial conditions.
+a) Reimbursement of travel expenses
+The usual commute between home and the first place of work at the beginning and end of regular working hours is not considered a business trip. If a business trip is undertaken in connection with the usual commute between home and the first place of work, only the distance exceeding the usual length of the commute is reimbursable. Trips undertaken in addition to the usual commute between home and the first place of work for business purposes are considered business trips. The same applies to trips undertaken outside of regular working hours, e.g., due to on-call duty. In these cases, the entire distance is reimbursable. The travel expense reimbursement is paid tax-free.
+
+The employee receives travel expense reimbursement for the use of a private car for business purposes. The amount is:
+
+- 0.30 EUR/km for cars
+- 0.20 EUR/km for other motorized vehicles (in exceptional cases).
+
+With this reimbursement, all claims of the employee against DEW21 or DONETZ for the use of the private car are settled.
+b) Carrying passengers
+Employees are required to offer rides to other colleagues on business trips.
+Business trips must be recorded in the IT system.
+A claim for reimbursement of travel expenses is only valid if the data is recorded correctly.
+The recorded data should be forwarded by the employee immediately at the beginning of the following month to the authorized management responsible for approval, taking into account the specifications of this VR. The responsible management is responsible for the content-related review of the employee's information in the event of approval, in particular with regard to the travel date and the destination/route of the trip.
+Only business trips made by the employee should be recorded. The destination/route of the trip must be specified in a way that allows it to be verified for control purposes; general information such as "city trip," "various companies," or "city center" is not permitted.
+By claiming reimbursement of travel expenses, the employee agrees to provide proof of the total mileage of the private vehicle used for revision purposes, if requested.
+d) Insurance coverage
+The insurance conditions applicable to passenger accident and comprehensive insurance are stipulated by the insurer and can be viewed at RRH - Liability and Insurance - (DSW21).
+
+Passenger Insurance
+In the event of a claim, RRH will handle the processing of the insurance claim for both the passenger accident insurance and the comprehensive insurance. The coverage amounts are EUR 20,000 in the event of death and EUR 40,000 in the event of total disability. In the event of partial disability, the amounts will be reduced accordingly, based on the percentage of disability. The passenger accident insurance applies to business trips based on the seat occupancy system: For each seat in the vehicle used, the aforementioned insurance amount applies.
+
+Comprehensive Insurance
+The comprehensive insurance covers damage to the vehicle used that is caused by accidents. If the employee's vehicle is damaged during a business trip, the employer will cover the repair costs, unless and to the extent that compensation can be obtained from third parties. RRH (DSW21) will handle the processing of the claim and, if necessary, involve an expert.
+
+RRH is also responsible for the legal assessment of the claim.
+
+If the employee's actions are intentional, or if the damage is caused by alcohol consumption while intoxicated or in connection with drug use/medication, any claim against the employer will be forfeited.
+
+If a claim cannot be settled or settled directly due to the proportionate involvement of a third party, the employee may request an advance payment, the amount of which will be determined by RRH at its discretion.
+e) Old contracts / VR 321-03
+VR 321-03 ceased to be valid on December 31, 2020. However, the regulations of VR 321-03 will continue to apply to any “agreements on the use of a privately owned car for business purposes” (referred to as “car use agreements”) that are still in effect on that date, even after December 31, 2020.

@@ -1,72 +1,90 @@
 """
-database.py – ChromaDB connection stub
+database.py – ChromaDB connection
 ======================================
-Your friend fills in the real ChromaDB logic here.
-For now everything is mocked so the rest of the app starts cleanly.
+Verbindt met de lokale ChromaDB database en haalt documenten op voor de RAG.
 """
 
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
+import chromadb
 import logging
 
-logger = logging.getLogger(__name__)
+# Voeg deze regel toe om INFO logs zichtbaar te maken in je terminal:
+logging.basicConfig(level=logging.INFO)
 
+logger = logging.getLogger(__name__)
 # ---------------------------------------------------------------------------
-# Global "client" placeholder – swap out for a real chromadb.Client() later
+# Globale variabelen voor de ChromaDB client en collectie
 # ---------------------------------------------------------------------------
 chroma_client = None
 chroma_collection = None
 
+# Het juiste pad naar jouw database map
+DB_PATH = "./DB_kjell/database" 
+
+# De naam van de collectie (tabel) in de database
+COLLECTION_NAME = "txt_collection" 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """
     FastAPI lifespan handler.
-    Runs startup code before `yield`, shutdown code after.
-    Replace the stubs below with real ChromaDB init when ready.
+    Start de verbinding met de lokale ChromaDB op wanneer de API start.
     """
     # --- STARTUP ---
     global chroma_client, chroma_collection
 
-    logger.info("Connecting to ChromaDB...")
-    # TODO (your friend): uncomment and configure when ChromaDB is ready
-    # import chromadb
-    # chroma_client = chromadb.HttpClient(host="localhost", port=8000)
-    # chroma_collection = chroma_client.get_or_create_collection("documents")
-    logger.info("ChromaDB stub initialised (not yet connected).")
+    logger.info("Verbinden met lokale ChromaDB...")
+    
+    # We gebruiken PersistentClient om de lokale database map uit te lezen
+    chroma_client = chromadb.PersistentClient(path=DB_PATH)
+    
+    try:
+        # GEFIXT: get_or_create voorkomt een crash als de collectie nog niet bestaat!
+        chroma_collection = chroma_client.get_or_create_collection(name=COLLECTION_NAME)
+        logger.info(f"ChromaDB succesvol verbonden. Collectie '{COLLECTION_NAME}' geladen of aangemaakt.")
+    except Exception as e:
+        logger.error(f"Fout bij laden of aanmaken van collectie: {e}")
+        chroma_collection = None
 
     yield  # <-- app runs here
 
     # --- SHUTDOWN ---
-    logger.info("Closing ChromaDB connection...")
-    # TODO: chroma_client.close() if needed
+    logger.info("ChromaDB connectie sluiten...")
 
 
 def get_collection():
     """
     Dependency – inject the ChromaDB collection into route handlers.
-    Usage in a route:
-        from database import get_collection
-        collection = Depends(get_collection)
     """
     if chroma_collection is None:
-        # Return None for now; routes handle the None case gracefully
         return None
     return chroma_collection
 
 
 async def query_documents(query_text: str, n_results: int = 5) -> list[str]:
     """
-    Retrieve the top-n most relevant document chunks for a query.
-    Returns a list of text strings that will be passed to the LLM as context.
+    Haalt de top-n meest relevante document chunks op voor een zoekopdracht.
+    Geeft een lijst met strings (de tekst) terug om als context aan de LLM te geven.
+    """
+    if chroma_collection is None:
+        logger.warning("Database is niet correct geladen. Retourneert een lege lijst.")
+        return []
 
-    TODO (your friend): replace stub with real ChromaDB query logic, e.g.:
+    logger.info(f"Zoeken in documenten naar: '{query_text}'")
+    
+    try:
+        # De daadwerkelijke zoekopdracht naar de database sturen
         results = chroma_collection.query(
             query_texts=[query_text],
             n_results=n_results,
         )
-        return results["documents"][0]
-    """
-    logger.debug(f"query_documents called with: '{query_text}' (stub)")
-    # Stub: return empty context until ChromaDB is wired up
+        
+        # ChromaDB geeft een 'dictionary' terug met geneste lijsten.
+        # We hebben alleen de gevonden tekst nodig uit ["documents"][0]
+        if results and "documents" in results and results["documents"]:
+            return results["documents"][0]
+    except Exception as e:
+        logger.error(f"Fout tijdens het zoeken in ChromaDB: {e}")
+        
     return []
